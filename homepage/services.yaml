@@ -43,6 +43,11 @@
         icon: filebrowser.png
         href: http://192.168.68.61:8085
         description: Server file manager
+    - Sim Lab:
+        icon: mdi-chart-bell-curve
+        href: "{{HOMEPAGE_VAR_SIMLAB_URL}}"
+        description: Sims
+        siteMonitor: "{{HOMEPAGE_VAR_SIMLAB_HEALTH}}"
 
 - Network & Security:
     - Pi-hole:
