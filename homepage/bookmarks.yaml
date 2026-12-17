@@ -34,6 +34,10 @@
     - Tailscale:
         - icon: si-tailscale-#ffffff
           href: https://login.tailscale.com/admin
+    - The Wheel:                                # runs on the gaming PC only: start it with Start Wheel.bat first
+        - icon: mdi-eye-circle-#e0303f
+          description: Game roulette
+          href: http://localhost:8777/
 
 - Media:
     - Jellyfin:
