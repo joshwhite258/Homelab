@@ -17,6 +17,16 @@
         - icon: todoist.png
           href: https://app.todoist.com
 
+- Projects:
+    - Project Tower:                            # opens only when signed in to claude.ai as Josh
+        - icon: mdi-office-building-#f5c76b
+          description: Project queue, tap a floor for what to do next
+          href: https://claude.ai/artifact/Rbs8hA5PwJ9GCsweVkEfdJ
+    - Todoist Projects:
+        - icon: todoist.png
+          description: All projects
+          href: https://app.todoist.com/app/projects
+
 - Lights:
     - All Lights On:
         - icon: mdi-lightbulb-on-#f5c76b
